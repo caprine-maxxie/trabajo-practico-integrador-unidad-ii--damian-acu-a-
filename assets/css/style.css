@@ -1,0 +1,57 @@
+/*
+============================================================
+==>Paleta de Colores<==
+============================================================
+==>Grises/Negros<==
+==>Blancos<==
+"Nieve Eterna" #ffffff
+"Silver Whisper" #e6e6e6
+==>Verdes<==
+"Best Green" #72c15b
+"Islamic green" #009a00
+"Sea Green" #0ead73
+==>Azules<==
+"Dark Cyan" #2d414c
+*/
+
+header {
+  background-color: #e6e6e6;
+}
+
+main {
+  background-color: #e6e6e6;
+}
+.carousel-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  justify-self: centers;
+}
+
+/*.carousel-item > img {
+  width: 50px;
+  height: 200px;
+  object-fit: cover;
+}*/
+
+.nav-link {
+  color: #009a00 !important;
+}
+
+#activo {
+  color: #ffffff !important;
+  border: #009a00;
+  border-radius: 10px;
+  background-color: #009a00;
+}
+
+#logotitle {
+  border-right: none;
+  padding-left: 10px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  padding-right: 10px;
+  background-color: #009a00;
+  padding: none;
+}
