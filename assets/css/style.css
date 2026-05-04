@@ -19,7 +19,7 @@ header {
 }
 
 main {
-  background-color: #e6e6e6;
+  background-color: #ffffff;
 }
 .carousel-inner {
   max-width: 800px;
@@ -54,4 +54,8 @@ main {
   padding-right: 10px;
   background-color: #009a00;
   padding: none;
+}
+
+#titulo {
+  padding: 4%;
 }
