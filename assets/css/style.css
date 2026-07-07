@@ -20,11 +20,32 @@ header {
 
 main {
   background-color: #e6e6e6;
+  border-radius: 10px;
+  margin: 2%;
 }
+
+#titulo {
+  padding: 1%;
+}
+
+#parrafo {
+  padding: 2%;
+  font-size: 20px;
+}
+
+#parrafo-info {
+  font-size: 32px;
+}
+
 .carousel-inner {
   max-width: 800px;
   margin: 0 auto;
   justify-self: centers;
+}
+
+ul {
+  text-align: center;
+  list-style-position: inside;
 }
 
 /*.carousel-item > img {
